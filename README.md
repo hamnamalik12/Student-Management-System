@@ -3,21 +3,21 @@ When user will run the
     **python main.py**
 
 All four text files will generate automatically;
-    1. enrollments.txt
-    2. records.txt
-    3. students.txt
-    4. subjects.txt
+1. enrollments.txt
+2. records.txt
+3. students.txt
+4. subjects.txt
 
 After running the main.py, Student Management system CLI will appear;
 user have to enter the number for activating corresponding functionality
-    1. Add Student
-    2. Add Subject
-    3. Enroll Student
-    4. Add Grade
-    5. Mark Attendance
-    6. View Student Report
-    7. View All Students
-    8. Exit
+1. Add Student
+2. Add Subject
+3. Enroll Student
+4. Add Grade
+5. Mark Attendance
+6. View Student Report
+7. View All Students
+8. Exit
 
 **Brief Description of how system works**
 1. User have to add the student first by giving **Student ID**, **Student Name**, **Section/batch**
